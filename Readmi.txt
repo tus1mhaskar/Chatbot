@@ -1,0 +1,10 @@
+python -m venv venv   
+.\venv\Scripts\Activate
+
+pip install ollama -> pip install -U langchain-ollama -> pip install -U langchain-google-genai (python -m pip install -U langchain-google-genai)
+
+import ollama -> from langchain_google_genai import ChatGoogleGenerativeAI
+
+ollama run llama3
+
+python app.py
